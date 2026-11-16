@@ -247,14 +247,6 @@ Boa parte da diferença vem de convenção de granularidade (enumerações agrup
 - Se uma chave for exposta, revogue-a no painel do provedor e gere outra.
 - Todos os dados são fictícios. Não inclua CPF, número de conta, cartão ou qualquer informação real.
 
-## Pendências
-
-1. **Apresentação** com demonstração ao vivo (pergunta central, multi-hop, KAG, algoritmos de grafo, abstenção). O artigo técnico está pronto, fora do repositório.
-2. Etapa 5: quando o LLM recusa escolher consulta duas vezes para uma pergunta com ID (B01 e B02 na avaliação final), usar o template do tipo de ID como alternativa.
-3. **Script de geração dos dados** (Python/Faker): pedido pelo plano, mas não está no repositório.
-4. Migrar `db.index.vector.queryNodes` (obsoleta) para a sintaxe `SEARCH` do Neo4j novo.
-5. `app_chunks_embeddings.py` é um exercício de aula sem relação com o projeto; pode ser removido.
-
 ## Dataset
 
 Dicionário de dados completo (todos os campos, valores e volumes) em `docs/dicionario_de_dados.md`; resumo em `BankGraph_AI_Dataset/README.txt`. O campo `split` separa `train`/`dev`/`test`: use `train` para desenvolvimento, `dev` para ajustes e `test` apenas na avaliação final.
